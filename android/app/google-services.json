@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "495909335316",
+    "firebase_url": "https://esp8266ledcontrol-a0c18-default-rtdb.firebaseio.com",
+    "project_id": "esp8266ledcontrol-a0c18",
+    "storage_bucket": "esp8266ledcontrol-a0c18.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495909335316:android:2e26b84e3c5ca0ab95d201",
+        "android_client_info": {
+          "package_name": "com.example.esp8266_led_control"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA4d4SCZBLKaSMjN2PFj27QvKAfddfzj4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495909335316:android:d05500421fd84b7695d201",
+        "android_client_info": {
+          "package_name": "com.example.parkinn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA4d4SCZBLKaSMjN2PFj27QvKAfddfzj4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
